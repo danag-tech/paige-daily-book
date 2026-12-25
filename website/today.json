@@ -1,32 +1,32 @@
 [
   {
-    "title": "苏菲的世界",
-    "author": "[挪] 乔斯坦·贾德",
-    "rating": "⭐8.8",
-    "cover": "https://danag-tech.github.io/paige-daily-book/covers/27a542340d468e54.jpg",
-    "summary": "该书以小说形式展开，通过一位哲学导师向十四岁女孩苏菲传授哲学知识的经过，呈现西方哲学的发展历程。叙述从前苏格拉底时代延伸至萨特，并涉及亚里士多德、笛卡儿、黑格尔等人的思想，同时结合当时的历史背景加以解释。苏菲不断收到不寻常的来信，世界像谜团般展开，她在神秘导师指引下思索并试图解开谜团。故事真相远比她所想的更怪异、更离奇，小说由此把哲学史线索与悬疑情节交织在一起。",
-    "recommended_date": "2026-12-24",
+    "title": "我虚拟，故我在",
+    "author": "杜骏飞",
+    "rating": "⭐9.1",
+    "cover": "https://danag-tech.github.io/paige-daily-book/covers/beb0ea2bb4c0e611.jpg",
+    "summary": "本书从哲学、传播学与认知科学等视角讨论智能时代的虚拟生存问题，考察数字虚拟与真实世界边界渐趋模糊后人类生命与数字生命的共存与共演。全书围绕赛博之心、人机融合、主体性悖论、人际与人机交往困境、数字遗骸保存及数字永生等议题展开，分章追问虚拟生存是否成立、数字形态能否拥有心灵、非生物生命被视作生命意味着什么。作者还讨论人类意志云端化、生存间性与数字死亡中的尊严问题，并以“永常与永恒”收束对数字永生的辨析。",
+    "recommended_date": "2026-12-25",
     "detail_url": "book.html?id=0",
-    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E8%8B%8F%E8%8F%B2%E7%9A%84%E4%B8%96%E7%95%8C"
+    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%88%91%E8%99%9A%E6%8B%9F%EF%BC%8C%E6%95%85%E6%88%91%E5%9C%A8"
   },
   {
-    "title": "中国哲学简史",
-    "author": "冯友兰",
-    "rating": "⭐9.3",
-    "cover": "https://danag-tech.github.io/paige-daily-book/covers/00177a9fd98619e9.jpg",
-    "summary": "该书由冯友兰撰写，以宏观开阔的视野梳理中国哲学的发展脉络，并打通古今中外的相关知识。全书在有限篇幅中融入作者对中国哲学的理解，将历史叙述与思想分析结合，呈现中国哲学的核心问题、主要流派与观念演变，是史与思的结晶。文本兼具哲人的洞见和对现实的人文关怀，在世界各地有多种译本，并被许多大学用作中国哲学通用教材，也常被视为了解中国古典文化与传统智慧的入门书。",
-    "recommended_date": "2026-12-24",
+    "title": "Agent设计模式 图解可复用智能体架构",
+    "author": "黄佳",
+    "rating": "⭐9.2",
+    "cover": "https://danag-tech.github.io/paige-daily-book/covers/b36999c56b417fe3.jpg",
+    "summary": "本书围绕智能体架构设计与工程实践展开，梳理传统软件工程与大模型应用之间的连接方式。上篇以历史演进为线索，分析软件范式从确定性结构走向概率性智能的过程，并交代智能体出现的背景。下篇构建涵盖感知、记忆、推理、行动、反思与协作的通用架构，拆解二十一个核心设计模式。全书结合架构、机制、实践与案例，讨论如何在不确定的大模型之上构建可靠系统，并给出可复用的方法论。",
+    "recommended_date": "2026-12-25",
     "detail_url": "book.html?id=1",
-    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E4%B8%AD%E5%9B%BD%E5%93%B2%E5%AD%A6%E7%AE%80%E5%8F%B2"
+    "weread_url": "https://weread.qq.com/web/search/books?keyword=Agent%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%20%E5%9B%BE%E8%A7%A3%E5%8F%AF%E5%A4%8D%E7%94%A8%E6%99%BA%E8%83%BD%E4%BD%93%E6%9E%B6%E6%9E%84"
   },
   {
-    "title": "纯粹理性批判",
-    "author": "[德] 康德",
-    "rating": "⭐9.6",
-    "cover": "https://danag-tech.github.io/paige-daily-book/covers/e58135fae783fdb8.jpg",
-    "summary": "该书由康德历时十一年完成，1781年初版，1787年再版，是德国古典哲学的重要著作。全书除序言和导言外，分为先验要素论与先验方法论，考察人类先天认识能力的来源、功能、条件、范围和界限，辨析理性能够认识什么、不能认识什么。作者由此讨论形而上学的命运与前途，试图为作为科学的形而上学奠定可靠基础。中译本由邓晓芒直接从德文译出、杨祖陶校订，并附德汉术语索引、汉德术语对照和人名索引。",
-    "recommended_date": "2026-12-24",
+    "title": "深入理解计算机系统 (第3版)",
+    "author": "Randal E. Bryant、David O'Hallaron",
+    "rating": "⭐9.7",
+    "cover": "https://danag-tech.github.io/paige-daily-book/covers/74527d7656822c42.jpg",
+    "summary": "本书第3版完全以x86-64为基础，重写了原有代码，并首次介绍处理浮点数据的程序机器级支持。处理器体系结构改为支持64位字和操作的设计，同时引入更多功能单元与复杂控制逻辑，使基于程序数据流表示的程序性能模型预测更可靠。链接部分扩充了用GOT和PLT创建位置无关代码的讨论，并描述库打桩等技术；信号处理部分细化了异步信号安全函数等内容。网络编程一章采用新函数，更新了协议无关与线程安全的实现方式。",
+    "recommended_date": "2026-12-25",
     "detail_url": "book.html?id=2",
-    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E7%BA%AF%E7%B2%B9%E7%90%86%E6%80%A7%E6%89%B9%E5%88%A4"
+    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%20%28%E7%AC%AC3%E7%89%88%29"
   }
 ]

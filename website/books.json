@@ -1,12 +1,42 @@
 [
   {
+    "title": "我虚拟，故我在",
+    "author": "杜骏飞",
+    "rating": "⭐9.1",
+    "cover": "https://danag-tech.github.io/paige-daily-book/covers/beb0ea2bb4c0e611.jpg",
+    "summary": "本书从哲学、传播学与认知科学等视角讨论智能时代的虚拟生存问题，考察数字虚拟与真实世界边界渐趋模糊后人类生命与数字生命的共存与共演。全书围绕赛博之心、人机融合、主体性悖论、人际与人机交往困境、数字遗骸保存及数字永生等议题展开，分章追问虚拟生存是否成立、数字形态能否拥有心灵、非生物生命被视作生命意味着什么。作者还讨论人类意志云端化、生存间性与数字死亡中的尊严问题，并以“永常与永恒”收束对数字永生的辨析。",
+    "recommended_date": "2026-12-25",
+    "detail_url": "book.html?id=0",
+    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%88%91%E8%99%9A%E6%8B%9F%EF%BC%8C%E6%95%85%E6%88%91%E5%9C%A8"
+  },
+  {
+    "title": "Agent设计模式 图解可复用智能体架构",
+    "author": "黄佳",
+    "rating": "⭐9.2",
+    "cover": "https://danag-tech.github.io/paige-daily-book/covers/b36999c56b417fe3.jpg",
+    "summary": "本书围绕智能体架构设计与工程实践展开，梳理传统软件工程与大模型应用之间的连接方式。上篇以历史演进为线索，分析软件范式从确定性结构走向概率性智能的过程，并交代智能体出现的背景。下篇构建涵盖感知、记忆、推理、行动、反思与协作的通用架构，拆解二十一个核心设计模式。全书结合架构、机制、实践与案例，讨论如何在不确定的大模型之上构建可靠系统，并给出可复用的方法论。",
+    "recommended_date": "2026-12-25",
+    "detail_url": "book.html?id=1",
+    "weread_url": "https://weread.qq.com/web/search/books?keyword=Agent%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%20%E5%9B%BE%E8%A7%A3%E5%8F%AF%E5%A4%8D%E7%94%A8%E6%99%BA%E8%83%BD%E4%BD%93%E6%9E%B6%E6%9E%84"
+  },
+  {
+    "title": "深入理解计算机系统 (第3版)",
+    "author": "Randal E. Bryant、David O'Hallaron",
+    "rating": "⭐9.7",
+    "cover": "https://danag-tech.github.io/paige-daily-book/covers/74527d7656822c42.jpg",
+    "summary": "本书第3版完全以x86-64为基础，重写了原有代码，并首次介绍处理浮点数据的程序机器级支持。处理器体系结构改为支持64位字和操作的设计，同时引入更多功能单元与复杂控制逻辑，使基于程序数据流表示的程序性能模型预测更可靠。链接部分扩充了用GOT和PLT创建位置无关代码的讨论，并描述库打桩等技术；信号处理部分细化了异步信号安全函数等内容。网络编程一章采用新函数，更新了协议无关与线程安全的实现方式。",
+    "recommended_date": "2026-12-25",
+    "detail_url": "book.html?id=2",
+    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%20%28%E7%AC%AC3%E7%89%88%29"
+  },
+  {
     "title": "苏菲的世界",
     "author": "[挪] 乔斯坦·贾德",
     "rating": "⭐8.8",
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/27a542340d468e54.jpg",
     "summary": "该书以小说形式展开，通过一位哲学导师向十四岁女孩苏菲传授哲学知识的经过，呈现西方哲学的发展历程。叙述从前苏格拉底时代延伸至萨特，并涉及亚里士多德、笛卡儿、黑格尔等人的思想，同时结合当时的历史背景加以解释。苏菲不断收到不寻常的来信，世界像谜团般展开，她在神秘导师指引下思索并试图解开谜团。故事真相远比她所想的更怪异、更离奇，小说由此把哲学史线索与悬疑情节交织在一起。",
     "recommended_date": "2026-12-24",
-    "detail_url": "book.html?id=0",
+    "detail_url": "book.html?id=3",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E8%8B%8F%E8%8F%B2%E7%9A%84%E4%B8%96%E7%95%8C"
   },
   {
@@ -16,7 +46,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/00177a9fd98619e9.jpg",
     "summary": "该书由冯友兰撰写，以宏观开阔的视野梳理中国哲学的发展脉络，并打通古今中外的相关知识。全书在有限篇幅中融入作者对中国哲学的理解，将历史叙述与思想分析结合，呈现中国哲学的核心问题、主要流派与观念演变，是史与思的结晶。文本兼具哲人的洞见和对现实的人文关怀，在世界各地有多种译本，并被许多大学用作中国哲学通用教材，也常被视为了解中国古典文化与传统智慧的入门书。",
     "recommended_date": "2026-12-24",
-    "detail_url": "book.html?id=1",
+    "detail_url": "book.html?id=4",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E4%B8%AD%E5%9B%BD%E5%93%B2%E5%AD%A6%E7%AE%80%E5%8F%B2"
   },
   {
@@ -26,7 +56,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/e58135fae783fdb8.jpg",
     "summary": "该书由康德历时十一年完成，1781年初版，1787年再版，是德国古典哲学的重要著作。全书除序言和导言外，分为先验要素论与先验方法论，考察人类先天认识能力的来源、功能、条件、范围和界限，辨析理性能够认识什么、不能认识什么。作者由此讨论形而上学的命运与前途，试图为作为科学的形而上学奠定可靠基础。中译本由邓晓芒直接从德文译出、杨祖陶校订，并附德汉术语索引、汉德术语对照和人名索引。",
     "recommended_date": "2026-12-24",
-    "detail_url": "book.html?id=2",
+    "detail_url": "book.html?id=5",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E7%BA%AF%E7%B2%B9%E7%90%86%E6%80%A7%E6%89%B9%E5%88%A4"
   },
   {
@@ -36,7 +66,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/3ae88ba38bdcda2f.jpg",
     "summary": "作者摩根·豪泽尔围绕财富、人性与幸福之间的关系，以20堂课和故事讨论金钱心理与理财行为。该书梳理逐利适可而止、投资无需每个决定都正确、长期结果不排斥一半判断出错、财富安全优先于巨大回报、复利效应与时间自由等反直觉原理。书中还写到全球销量超过400万册、有53种语言版本，并曾位列美国亚马逊理财类第一。该书被《华尔街日报》称为近年来最好、最具原创性的理财类图书，并入选纳斯达克官网2022年度十佳投资类图书。",
     "recommended_date": "2026-12-23",
-    "detail_url": "book.html?id=3",
+    "detail_url": "book.html?id=6",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E9%87%91%E9%92%B1%E5%BF%83%E7%90%86%E5%AD%A6%20%3A%20%E8%B4%A2%E5%AF%8C%E3%80%81%E4%BA%BA%E6%80%A7%E5%92%8C%E5%B9%B8%E7%A6%8F%E7%9A%84%E6%B0%B8%E6%81%92%E7%9C%9F%E7%9B%B8"
   },
   {
@@ -46,7 +76,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/2931a026d6715400.jpg",
     "summary": "该书采用问答形式讲解财务报表知识，从会计基础与报表结构入手，说明资产负债表、利润表、现金流量表的关键项目及其相互关系，并配合实战案例演示财务分析的基本路径。作者肖星为清华大学会计系主任，书中整理其执教经验，围绕关键数据如何读取、指标如何比较、财务信息如何用于判断展开问答。全书以循序渐进的方式覆盖报表概念、数据分析和决策场景，保留企业管理与咨询中的常见财务问题，并给出可操作的分析步骤。",
     "recommended_date": "2026-12-23",
-    "detail_url": "book.html?id=4",
+    "detail_url": "book.html?id=7",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E4%B8%80%E6%9C%AC%E4%B9%A6%E8%AF%BB%E6%87%82%E8%B4%A2%E6%8A%A5"
   },
   {
@@ -56,7 +86,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/2938dd1ef3010784.jpg",
     "summary": "作者渔阳毕业于北京大学，赴美求学后进入华尔街担任交易员。本书以亲身经历为线索，以市政债券为切入口，叙述华尔街从盛世末期到2008年金融海啸再到后海啸秩序的变化。书中写到镀金时代、夏季风暴、贝尔斯登陷落、雷曼地震与黑暗时刻，呈现次贷危机蔓延并冲击五大投行中三家的过程，也梳理后海啸时代的新市场与新思维。全书以华尔街的大时代故事为背景，将金融危机中的关键节点按时间推进展开，并穿插财经投资知识。",
     "recommended_date": "2026-12-23",
-    "detail_url": "book.html?id=5",
+    "detail_url": "book.html?id=8",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E4%B9%B1%E4%B8%96%E5%8D%8E%E5%B0%94%E8%A1%97%20%3A%20%E4%B8%80%E4%BD%8D%E5%8D%8E%E4%BA%BA%E4%BA%A4%E6%98%93%E5%91%98%E4%BA%B2%E5%8E%862008%E5%B9%B4%E7%BE%8E%E5%9B%BD%E9%87%91%E8%9E%8D%E6%B5%B7%E5%95%B8"
   },
   {
@@ -66,7 +96,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/c5fbe80d90214c02.jpg",
     "summary": "本书由本·霍洛维茨所著，依据其在硅谷二十余年的创业、管理和投资经历，讨论创业公司从创立、经营到人才选拔、企业文化、销售及首席执行官与董事会关系等难题。作者从解雇高管、从朋友公司挖人、招聘资深人士、顺境与战时首席执行官的区别、如何规划企业文化、是否出售公司等具体问题展开，并讲述与比尔·坎贝尔、安迪·拉切列夫、迈克尔·奥维茨等人的交往经历，以及与马克·安德森长期合作的经历。书中区分常规管理与危机处置，强调事情搞砸后的应对方法。",
     "recommended_date": "2026-12-22",
-    "detail_url": "book.html?id=6",
+    "detail_url": "book.html?id=9",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E5%88%9B%E4%B8%9A%E7%BB%B4%E8%89%B0%20%3A%20%E5%A6%82%E4%BD%95%E5%AE%8C%E6%88%90%E6%AF%94%E9%9A%BE%E6%9B%B4%E9%9A%BE%E7%9A%84%E4%BA%8B"
   },
   {
@@ -76,7 +106,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/00740c0089f3c559.jpg",
     "summary": "本书由余盛所著，从企业竞争和国力较量两条线索系统梳理全球芯片产业的发展历程。全书分为全球芯风云与中国芯势力两部分，上部讲述全球芯片产业成长和产业链变迁，下部讨论中国芯片的崛起及产业发展的最新动态。作者以通俗语言说明芯片产品与芯片市场从历史、现状到未来的发展脉络，并解释一块小芯片为何成为大国竞争的核心焦点、牵动亿万人的命运。",
     "recommended_date": "2026-12-22",
-    "detail_url": "book.html?id=7",
+    "detail_url": "book.html?id=10",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E8%8A%AF%E7%89%87%E6%88%98%E4%BA%89"
   },
   {
@@ -86,7 +116,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/906afc7b9e7c339b.jpg",
     "summary": "本书由克莱顿·克里斯坦森所著，聚焦管理精良的成熟企业为何在技术或市场变化中失去领先地位。作者以多个产业案例说明，企业重视现有客户需求、持续投资新技术，仍可能被新产业和新竞争方式影响。书中讨论成功公司如何利用创新取得优势，以及经营者如何重新认识顾客与产品，曾获全球商业书籍奖等。该书被《福布斯》列为二十世纪最具影响的二十本商业图书之一。",
     "recommended_date": "2026-12-22",
-    "detail_url": "book.html?id=8",
+    "detail_url": "book.html?id=11",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E5%88%9B%E6%96%B0%E8%80%85%E7%9A%84%E7%AA%98%E5%A2%83"
   },
   {
@@ -96,7 +126,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/0c66915a4e55bcc6.jpg",
     "summary": "本书是诺贝尔文学奖得主马里奥·巴尔加斯·略萨的长篇小说，故事置于奥德利亚将军独裁时期的秘鲁。来自中产阶级家庭的年轻人圣地亚哥·萨瓦拉经历道德观的坍塌，怀揣文学梦的知识分子在腐化权力面前逐渐放弃理想，利马城各阶层的生活随之展开。小说以对话波、通管法等复合叙事手法串联部长、将军、富豪、流氓、打手与交际花等约七十个人物，呈现独裁政府统治下的社会全貌。作者将政治思考融入多声部结构，使权力结构、个人抵制与挫败得到细密刻画，被视为其写作技巧达到高峰的代表作之一。",
     "recommended_date": "2026-12-21",
-    "detail_url": "book.html?id=9",
+    "detail_url": "book.html?id=12",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E9%85%92%E5%90%A7%E9%95%BF%E8%B0%88"
   },
   {
@@ -106,7 +136,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/a532970dbafb5c0d.jpg",
     "summary": "本书是韩国作家韩江获国际布克文学奖的代表作，围绕一位誓死不愿加入人类群体的女性展开。小说从她拒绝食肉的选择写起，将家庭关系、身体自主与群体规范之间的冲突逐步推到前台，并追问人类的暴力能够达到何种程度、理智与疯狂的边界如何界定。作品以冷峻而锐利的叙述呈现个体与社会秩序之间的抵牾，也把理解他人这一难题置于伦理层面。该作曾获韩国李箱文学奖，并被译介至多个国家和地区，是韩江文学创作中具有标志性的作品。",
     "recommended_date": "2026-12-21",
-    "detail_url": "book.html?id=10",
+    "detail_url": "book.html?id=13",
     "weread_url": "https://weread.qq.com/web/search/books?keyword=%E7%B4%A0%E9%A3%9F%E8%80%85"
   },
   {
@@ -116,37 +146,7 @@
     "cover": "https://danag-tech.github.io/paige-daily-book/covers/2f51e6ed53784d9a.jpg",
     "summary": "本书是沈大成暌违五年推出的短篇小说集，收录十四个故事，集中书写普通生活中突然偏航的瞬间。鸟不断撞击窗子，松林记得有二十二只醉酒的鹦鹉飞过，一个人的身体被无法解释的欲望接管，随口编出的故事侵入现实，人物也被允许暂时离开正常生活。作品从日常秩序的细小裂缝进入都市人的精神处境，呈现疏离、失控与意义感松动时的生活状态。作者以细密洞察把现实轻轻推歪，让怪癖者、残缺者与逃离者共同构成一组奇想叙事，保持克制而清楚的都市观察。",
     "recommended_date": "2026-12-21",
-    "detail_url": "book.html?id=11",
-    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%A4%AD%E5%9C%86%E5%BD%A2%E5%8D%88%E5%90%8E"
-  },
-  {
-    "title": "世界摄影史",
-    "author": "内奥米•罗森布拉姆",
-    "rating": "⭐8.8",
-    "cover": "https://danag-tech.github.io/paige-daily-book/covers/879ad0e7b7cf5c0a.jpg",
-    "summary": "本书按年代和主题追溯摄影艺术的演变历程，兼及理念传播中摄影扮演的多种角色。作者重点关注肖像摄影、纪实摄影、广告摄影、摄影报道，以及相机作为个人艺术表达媒介等主题，并为作出杰出贡献的摄影师或风格代表人物提供小传。书中编有七个图片集，深入展现肖像、风光、社会和科学纪实、彩色摄影与摄影报道的范例，另收录三段技术简史及白描插图，阐释器材、材料和工艺的重要发明。修订版更新了摄影年表、术语表和参考书目。",
-    "recommended_date": "2026-12-20",
-    "detail_url": "book.html?id=12",
-    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E4%B8%96%E7%95%8C%E6%91%84%E5%BD%B1%E5%8F%B2"
-  },
-  {
-    "title": "早春的中国",
-    "author": "[日] 久保田博二",
-    "rating": "⭐9.0",
-    "cover": "https://danag-tech.github.io/paige-daily-book/covers/95f78a3977f2865d.jpg",
-    "summary": "1978至1985年，玛格南图片社首位亚洲成员、日本摄影师久保田博二用1000多天几乎走遍中国全部省份，拍摄超过20万张彩色照片。他住人民公社、上旱厕、坐牛车，观察中国人的衣着、饮食、工作和旅行，记录传统元素与新表达并存的日常生活。本书从精装版基础中挑选200余张经典作品，以更便于阅读的开本和装帧呈现这一时期的风貌。影像覆盖森林、丘陵、沙漠、高原、农田、马路、餐桌和广场，呈现传统与现代交织的中国。",
-    "recommended_date": "2026-12-20",
-    "detail_url": "book.html?id=13",
-    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%97%A9%E6%98%A5%E7%9A%84%E4%B8%AD%E5%9B%BD"
-  },
-  {
-    "title": "明室 : 摄影札记",
-    "author": "[法] 罗兰·巴尔特",
-    "rating": "⭐8.6",
-    "cover": "https://danag-tech.github.io/paige-daily-book/covers/cd039721bfe6e1dc.jpg",
-    "summary": "本书由罗兰·巴尔特应《电影手册》之邀写成，围绕摄影评论展开。作者选取十几幅过去与当代、著名与无名的照片，作为评说对象，不讨论摄影师与照片的关系，而以观看照片的人与照片的互动为考察中心。他把照片意义分为意趣和刺点：意趣是可理解和交流的文化空间，刺点则是刺激人的局部细节。书中思考从符号学结构主义转向现象学，并延伸到文化与社会关系，文字带有作者浓厚的情感体验，该书在摄影评论界声誉卓著。",
-    "recommended_date": "2026-12-20",
     "detail_url": "book.html?id=14",
-    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%98%8E%E5%AE%A4%20%3A%20%E6%91%84%E5%BD%B1%E6%9C%AD%E8%AE%B0"
+    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%A4%AD%E5%9C%86%E5%BD%A2%E5%8D%88%E5%90%8E"
   }
 ]
