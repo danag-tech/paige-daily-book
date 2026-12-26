@@ -1,32 +1,32 @@
 [
   {
-    "title": "我虚拟，故我在",
-    "author": "杜骏飞",
+    "title": "挽救计划",
+    "author": "[美] 安迪·威尔",
     "rating": "⭐9.1",
-    "cover": "https://danag-tech.github.io/paige-daily-book/covers/beb0ea2bb4c0e611.jpg",
-    "summary": "本书从哲学、传播学与认知科学等视角讨论智能时代的虚拟生存问题，考察数字虚拟与真实世界边界渐趋模糊后人类生命与数字生命的共存与共演。全书围绕赛博之心、人机融合、主体性悖论、人际与人机交往困境、数字遗骸保存及数字永生等议题展开，分章追问虚拟生存是否成立、数字形态能否拥有心灵、非生物生命被视作生命意味着什么。作者还讨论人类意志云端化、生存间性与数字死亡中的尊严问题，并以“永常与永恒”收束对数字永生的辨析。",
-    "recommended_date": "2026-12-25",
+    "cover": "https://danag-tech.github.io/paige-daily-book/covers/58cb6adcc1d1b218.jpg",
+    "summary": "本书是安迪·威尔创作的科幻小说，以硬核工程细节和幽默叙述展开一场太空救援。主人公瑞恩·格雷斯在陌生环境中醒来，失去对自己身份的记忆，只能从零散线索中拼凑经历，并面对关乎地球存续的紧迫任务。故事把科学谜题、孤立处境与跨物种协作放在同一条主线中，两个世界同时陷入危险，人类与一个能力出众的外星生命必须寻找解决办法。作品延续作者擅长的技术推演和节奏紧凑的叙事，出版后进入多家畅销书榜单。",
+    "recommended_date": "2026-12-26",
     "detail_url": "book.html?id=0",
-    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%88%91%E8%99%9A%E6%8B%9F%EF%BC%8C%E6%95%85%E6%88%91%E5%9C%A8"
+    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%8C%BD%E6%95%91%E8%AE%A1%E5%88%92"
   },
   {
-    "title": "Agent设计模式 图解可复用智能体架构",
-    "author": "黄佳",
+    "title": "现实不似你所见 : 量子引力之旅",
+    "author": "[意] 卡洛·罗韦利",
     "rating": "⭐9.2",
-    "cover": "https://danag-tech.github.io/paige-daily-book/covers/b36999c56b417fe3.jpg",
-    "summary": "本书围绕智能体架构设计与工程实践展开，梳理传统软件工程与大模型应用之间的连接方式。上篇以历史演进为线索，分析软件范式从确定性结构走向概率性智能的过程，并交代智能体出现的背景。下篇构建涵盖感知、记忆、推理、行动、反思与协作的通用架构，拆解二十一个核心设计模式。全书结合架构、机制、实践与案例，讨论如何在不确定的大模型之上构建可靠系统，并给出可复用的方法论。",
-    "recommended_date": "2026-12-25",
+    "cover": "https://danag-tech.github.io/paige-daily-book/covers/ef8620bd40934871.jpg",
+    "summary": "本书由意大利理论物理学家卡洛·罗韦利撰写，围绕世界的基本构成、时间与空间的实在性以及现实的本质展开追问。作者从德谟克利特讲到爱因斯坦，从法拉第讲到引力波，并把经典物理到量子引力的发展串联为一条思想线索。书中考察现实概念如何随时间变化，也介绍当代物理学家理解宇宙结构的若干路径，在作者此前简明物理读物的基础上作出更深入的理论解释。",
+    "recommended_date": "2026-12-26",
     "detail_url": "book.html?id=1",
-    "weread_url": "https://weread.qq.com/web/search/books?keyword=Agent%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%20%E5%9B%BE%E8%A7%A3%E5%8F%AF%E5%A4%8D%E7%94%A8%E6%99%BA%E8%83%BD%E4%BD%93%E6%9E%B6%E6%9E%84"
+    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E7%8E%B0%E5%AE%9E%E4%B8%8D%E4%BC%BC%E4%BD%A0%E6%89%80%E8%A7%81%20%3A%20%E9%87%8F%E5%AD%90%E5%BC%95%E5%8A%9B%E4%B9%8B%E6%97%85"
   },
   {
-    "title": "深入理解计算机系统 (第3版)",
-    "author": "Randal E. Bryant、David O'Hallaron",
-    "rating": "⭐9.7",
-    "cover": "https://danag-tech.github.io/paige-daily-book/covers/74527d7656822c42.jpg",
-    "summary": "本书第3版完全以x86-64为基础，重写了原有代码，并首次介绍处理浮点数据的程序机器级支持。处理器体系结构改为支持64位字和操作的设计，同时引入更多功能单元与复杂控制逻辑，使基于程序数据流表示的程序性能模型预测更可靠。链接部分扩充了用GOT和PLT创建位置无关代码的讨论，并描述库打桩等技术；信号处理部分细化了异步信号安全函数等内容。网络编程一章采用新函数，更新了协议无关与线程安全的实现方式。",
-    "recommended_date": "2026-12-25",
+    "title": "宇宙",
+    "author": "[美]卡尔·萨根",
+    "rating": "⭐9.3",
+    "cover": "https://danag-tech.github.io/paige-daily-book/covers/7fc410c2dd590ab0.jpg",
+    "summary": "本书由天文学家卡尔·萨根撰写，是同名纪录片的姊妹篇，也是一部影响深远的天文科普著作。全书把科学思辨与人文精神放在同一条叙事线上，从身边的日常现象追溯到宇宙万物的开端，并以浩渺的宇宙视角审视人类自身。作者在天文、生物、化学和地理学之间展开跨学科联系，又把科学与历史、艺术、人类学和哲学交织起来，呈现宇宙的前世今生以及人在宇宙中的位置。",
+    "recommended_date": "2026-12-26",
     "detail_url": "book.html?id=2",
-    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%20%28%E7%AC%AC3%E7%89%88%29"
+    "weread_url": "https://weread.qq.com/web/search/books?keyword=%E5%AE%87%E5%AE%99"
   }
 ]
